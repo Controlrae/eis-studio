@@ -1,0 +1,38 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# build products
+/build/
+/dist/
+/build_out/
+*.exe
+
+# results and projects written by the app
+/outputs/
+*_outputs/
+/projects/
+*.eisproj
+*.opj
+*.opju
+docs/*.pdf
+
+# keys and signatures
+*.key
+*.pem
+integrity.sig
+
+# measured data never belongs in this repository
+raw_data/
+data/
+*.mpr
+*.mpt
+
+# editors and system
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

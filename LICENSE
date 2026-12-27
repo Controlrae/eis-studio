@@ -1,0 +1,18 @@
+Copyright (c) 2026 Jeong-Rae Jo. All rights reserved.
+
+The source code, documentation and images in this repository are published as
+a portfolio. You may view them, and you may download and run an unmodified
+copy privately to evaluate the author's work. No other permission is granted:
+you may not otherwise use, copy, modify, merge, publish, distribute,
+sublicense or sell them, in whole or in part, without prior written permission
+from the copyright holder.
+
+GitHub's Terms of Service allow other GitHub users to view and fork public
+repositories within GitHub. Nothing in this file limits those rights.
+
+Third-party libraries are not part of this repository. They are installed
+separately and remain under their own licenses. See THIRD_PARTY.md.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
